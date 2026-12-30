@@ -60,8 +60,8 @@ header nav a[aria-current] { box-shadow: inset 0 0 0 1px var(--soft); }
 h3:has(.icon) { display: flex; align-items: center; gap: 12px; }
 
 /* One layout for every project: title, description, links, then screenshots. */
-.projects { display: grid; gap: 32px; margin-top: 28px; }
-.projects:has(.shots) { gap: 64px; }
+.projects { display: grid; gap: 16px; margin-top: 28px; }
+section > .projects > article { padding: 20px 24px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
 .projects h3 { font-size: 21px; line-height: 1.4; letter-spacing: 0; }
 .projects p { margin-top: 6px; color: var(--soft); }
 .links { display: flex; flex-wrap: wrap; gap: 0 24px; }
@@ -90,6 +90,7 @@ h2 + .facts { margin-top: 20px; }
   header nav { gap: 6px; }
   header nav a { flex: auto; padding-inline: 6px; font-size: 14px; text-align: center; }
   .facts div { grid-template-columns: 6em 1fr; }
+  section > .projects > article { padding: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
