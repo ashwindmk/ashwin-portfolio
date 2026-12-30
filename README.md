@@ -20,4 +20,4 @@ Push to `main`, with GitHub Pages set to deploy from the root of `main`.
 
 `images/share.png` is the link preview: a 1200 x 630 screenshot of the top of the home page. Retake it when that part changes.
 
-`downloads/app-analytics.apk` is the signed release build of App Analytics. Replace it when a new version is released.
+`downloads/app-analytics.apk` is the signed `full` release build of App Analytics, which lists every installed app. The `play` build is for Google Play. Replace it when a new version is released.
