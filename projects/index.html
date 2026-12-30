@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Projects | Ashwin Dinesh</title>
-<meta name="description" content="Open-source SDKs, plugins and libraries by Ashwin Dinesh.">
+<meta name="description" content="Mobile apps, web apps and libraries by Ashwin Dinesh.">
 <link rel="canonical" href="https://ashwindmk.github.io/ashwin-portfolio/projects/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ashwindmk.github.io/ashwin-portfolio/projects/">
 <meta property="og:title" content="Projects | Ashwin Dinesh">
-<meta property="og:description" content="Open-source SDKs, plugins and libraries by Ashwin Dinesh.">
+<meta property="og:description" content="Mobile apps, web apps and libraries by Ashwin Dinesh.">
 <meta property="og:image" content="https://ashwindmk.github.io/ashwin-portfolio/images/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b0b">
@@ -25,8 +25,6 @@
   <a class="name" href="../">Ashwin Dinesh</a>
   <nav aria-label="Main">
     <a href="../blog/">Blog</a>
-    <a href="../mobile-apps/">Mobile apps</a>
-    <a href="../web-apps/">Web apps</a>
     <a href="../github/">GitHub</a>
     <a href="../projects/" aria-current="page">Projects</a>
     <a href="../resume/">Resume</a>
@@ -36,11 +34,61 @@
 <main id="main">
 <section class="top">
   <h1>Projects</h1>
-  <p class="lead">SDKs, plugins and libraries for other developers.</p>
+  <p class="lead">Mobile apps, web apps, and libraries for other developers.</p>
 </section>
 
-<section>
-  <h2>My libraries</h2>
+<section id="mobile">
+  <h2>Mobile</h2>
+  <h3 class="sub">On my own</h3>
+  <div class="apps">
+    <article>
+      <img src="../images/quotes-widget.webp" width="560" height="1120" loading="lazy" alt="Android home screen with a quote shown over a mountain wallpaper">
+      <h4><img class="icon" src="../images/quotes-widget-icon.webp" width="144" height="144" alt=""><a href="https://play.google.com/store/apps/details?id=com.ashwin.apps.android.quoteswidget">Quotes Widget</a></h4>
+      <p>A home screen widget that syncs new quotes, takes your own, and lets you change fonts, colours and alignment. Kotlin.</p>
+    </article>
+    <article>
+      <img src="../images/formula-book.webp" width="560" height="1120" loading="lazy" alt="The Formula Book showing a coloured periodic table">
+      <h4><img class="icon" src="../images/formula-book-icon.webp" width="144" height="144" alt=""><a href="https://play.google.com/store/apps/details?id=com.ashwin.android.theformulabook">The Formula Book</a></h4>
+      <p>Formulas, values and definitions for maths, physics and chemistry. Kotlin and WebView.</p>
+    </article>
+    <article>
+      <img src="../images/app-analytics.webp" width="560" height="1120" loading="lazy" alt="App Analytics listing the apps installed on a phone">
+      <h4><img class="icon" src="../images/app-analytics-icon.webp" width="144" height="144" alt="">App Analytics</h4>
+      <p>Shows the permissions, versions and deep links of installed apps, and extracts their APK files. Kotlin.</p>
+    </article>
+  </div>
+  <h3 class="sub">With a team</h3>
+  <ul class="repos">
+    <li><a href="https://play.google.com/store/apps/details?id=com.mirraw.android">Mirraw</a><p>Shopping app. I built the returns panel, added card and net banking payments, and raised crash-free sessions from 92.8% to 99.98%.</p></li>
+    <li><h4>Webex Expert on Demand</h4><p>Hands-free calling at Cisco for RealWear headsets and Google Glass. I added live photo capture and moved the app to MVVM.</p></li>
+    <li><h4>Vyng</h4><p>Android phone app. I added video calls, call notifications and the after-call menu.</p></li>
+  </ul>
+</section>
+
+<section id="web">
+  <h2>Web</h2>
+  <div class="feature">
+  <div>
+    <h3><img class="icon" src="../images/system-designer-icon.svg" width="144" height="144" alt="">System Designer</h3>
+    <p class="lead">A browser-based editor for system design diagrams.</p>
+    <p>Drag in services, databases and queues, connect them, and export to PNG, SVG or PDF. Diagrams save automatically and stay in your browser, with no account or server.</p>
+    <p>React, TypeScript, Vite and IndexedDB, tested with Vitest and Playwright.</p>
+    <p class="actions">
+      <a class="button" href="https://ashwindmk.github.io/system-designer/">Open the editor</a>
+      <a class="button plain" href="https://github.com/ashwindmk/system-designer">View code</a>
+    </p>
+  </div>
+  <img src="../images/system-designer.webp" width="1600" height="1000" alt="System Designer showing a client, load balancer and service connected to a cache, database and queue">
+  </div>
+  <ul class="repos">
+    <li><a href="https://ashwindmk.github.io/reactjs-task-tracker">Task Tracker</a><p>A simple personal task list. React, hosted on GitHub Pages.</p></li>
+    <li><a href="https://deep-sources.firebaseapp.com">Deep Sources</a><p>Free chapters on astronomy, mathematics, physics and computer science. AngularJS, SCSS, KaTeX and MathJax, hosted on Firebase.</p></li>
+  </ul>
+</section>
+
+<section id="libraries">
+  <h2>Libraries</h2>
+  <h3 class="sub">On my own</h3>
   <ul class="repos">
     <li><a href="https://github.com/ashwindmk/android_enhancedgeofence_java">Enhanced Geofence</a><p>Android library that works around the limits of native geofencing. Java.</p></li>
     <li><a href="https://bitbucket.org/ashwin_dinesh/android_cache_manager/src/master/">Cache Manager</a><p>Android caching for strings, JSON and bitmaps. Kotlin.</p></li>
@@ -49,10 +97,7 @@
     <li><a href="https://github.com/ashwindmk/Android-Description-Overlay-Library">Description Overlay</a><p>Introduces the parts of an Android screen to new users. Java.</p></li>
     <li><a href="https://github.com/ashwindmk/cordova-plugin-android-fcm">FCM plugin for Cordova</a><p>Customisable Firebase push notifications for Cordova apps on Android. Java.</p></li>
   </ul>
-</section>
-
-<section>
-  <h2>At WebEngage</h2>
+  <h3 class="sub">At WebEngage</h3>
   <ul class="repos">
     <li><a href="https://pub.dev/packages/webengage_flutter">Flutter plugin</a><p>Started and built from scratch. Dart.</p></li>
     <li><a href="https://github.com/WebEngage/webengage-unity">Unity plugin</a><p>Started and built from scratch, for Android and iOS. C#.</p></li>

@@ -2,7 +2,7 @@
 
 My personal site: plain HTML and CSS, with no build step.
 
-Each page is a folder with an `index.html`. The menu is repeated in every page, so change it in all seven. The blog page lists posts from the blog's RSS feed by itself (`blog.js`).
+Each page is a folder with an `index.html`. The menu is repeated in every page, so change it in all five. The blog page lists posts from the blog's RSS feed by itself (`blog.js`).
 
 ## Run locally
 
